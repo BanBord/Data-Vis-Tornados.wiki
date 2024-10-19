@@ -187,9 +187,3 @@
       }
   }
   ```
-
-Citations:
-[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/28970681/b2a9375a-cd35-4f80-b823-bddc2562047e/index.html
-[2] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/28970681/427287b2-04e0-4e09-935a-be68b3abe6ca/main.js
-[3] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/28970681/93b6aba6-c90c-4041-9b99-174e5a9721d3/selectionBoxes.js
-[4] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/28970681/070d90c0-8744-4a1e-bb27-7c325fd3e289/slider.js
