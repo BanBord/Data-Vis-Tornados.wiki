@@ -1,4 +1,4 @@
-## Documentation for Data Visualization Repository
+## Main javascript components
 
 ### **main.js**
 
